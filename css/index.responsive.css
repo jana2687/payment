@@ -1,0 +1,27 @@
+@media (min-width: 320px) and (max-width: 992px) {
+    #payment .methods {
+        flex-direction: column;
+    }
+
+    #payment .methods .item {
+        width: 100%;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 992px) {}
+
+@media (min-width: 577px) and (max-width: 992px) {}
+
+@media (min-width: 769px) and (max-width: 992px) {
+    #payment .methods {
+        flex-direction: row;
+    }
+
+    #payment .methods .item {
+        width: 50%;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}
